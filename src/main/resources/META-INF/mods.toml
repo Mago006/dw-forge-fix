@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/Mago006/dw-forge-fix/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/Mago006/dw-forge-fix"
+authors="${mod_authors}"
+credits="Dynamic Waters is made by AdamNew. This is an independent, unofficial fix."
+description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Opcional: o fix só faz algo se o Dynamic Waters estiver instalado (o mixin é opcional).
+[[dependencies.${mod_id}]]
+    modId="dynamicwaters"
+    mandatory=false
+    versionRange="[14.0,)"
+    ordering="NONE"
+    side="BOTH"
